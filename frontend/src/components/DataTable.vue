@@ -1,6 +1,9 @@
 <template>
-  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
-    <h3 class="text-base font-semibold text-gray-900 mb-4">Dataset Preview</h3>
+  <div class="card p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-base font-semibold text-gray-900">Dataset Preview</h3>
+      <span class="text-sm text-gray-500">{{ data.length }} rows</span>
+    </div>
     
     <div class="overflow-x-auto rounded-lg border border-gray-200">
       <table class="min-w-full divide-y divide-gray-200">
